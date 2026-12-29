@@ -53,7 +53,7 @@ def register_registration_handlers(router: Router, engine) -> None:
         if mijoz_id is not None:
             await state.update_data(mijoz_id=mijoz_id, savat={})
             await state.set_state(None)
-            await message.answer("Xush kelibsiz!", reply_markup=ReplyKeyboardRemove())
+            await message.answer("BEK_MARKET do'koni!", reply_markup=ReplyKeyboardRemove())
             await menyuni_korsat(message)
             return
         await state.update_data(telefon=telefon)

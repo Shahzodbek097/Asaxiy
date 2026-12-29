@@ -8,7 +8,7 @@ router = Router()
 
 @router.message(CommandStart())
 async def start(message: Message):
-    await message.answer("Asaxiy do‘koniga xush kelibsiz!")
+    await message.answer("BEK_MARKET do‘koniga xush kelibsiz!")
 
 async def main():
     secret = Settings().bot_token
